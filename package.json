@@ -1,0 +1,46 @@
+{
+  "name": "chat-websocket-app",
+  "version": "1.0.0",
+  "description": "Aplicación de chat en tiempo real usando WebSockets con Node.js, Express y Socket.IO",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "dev:debug": "nodemon --inspect src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "echo \"Linting not configured yet\"",
+    "build": "echo \"No build step required\"",
+    "clean": "rm -rf node_modules package-lock.json",
+    "reinstall": "npm run clean && npm install"
+  },
+  "keywords": [
+    "chat",
+    "websocket",
+    "socket.io",
+    "real-time",
+    "node.js",
+    "express",
+    "javascript"
+  ],
+  "author": "Chat WebSocket App Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chat-websocket-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/chat-websocket-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/chat-websocket-app#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
